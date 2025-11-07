@@ -1,0 +1,1039 @@
+{
+  "game": {
+    "title": "Beaker Academy",
+    "version": "2.0.0",
+    "description": "Apprentissage ludique des volumes et conversions pour enfants du primaire français (CP à CM2).",
+    "target_audience": {
+      "age_range": "6-11 ans",
+      "school_levels": ["CP", "CE1", "CE2", "CM1", "CM2"],
+      "curriculum": "Programme français - Grandeurs et mesures"
+    },
+
+    "game_mechanics": {
+      "interactions": [
+        {
+          "type": "drag_and_drop",
+          "description": "Glisser un bécher source sur un bécher cible pour verser"
+        },
+        {
+          "type": "click_to_pour",
+          "description": "Cliquer sur source puis sur cible (tactile-friendly)"
+        }
+      ],
+      "visual_feedback": {
+        "pouring_animation": "Arc de liquide animé avec effet de remplissage",
+        "valid_target": "Surbrillance verte + pulsation",
+        "invalid_action": "Secousse + message explicatif",
+        "success": "Confetti + fanfare + animation de récompense"
+      },
+      "tolerance_system": {
+        "CP": "±20 ml (très tolérant)",
+        "CE1": "±15 ml",
+        "CE2": "±10 ml",
+        "CM1": "±5 ml",
+        "CM2": "±2 ml (précis)"
+      }
+    },
+
+    "worlds": [
+      {
+        "id": "world_1",
+        "internal_id": "premiers-pas",
+        "title": "Les Premiers Pas du Petit Chimiste",
+        "theme": "Laboratoire Coloré",
+        "target_age": "6-8 ans (CP/CE1)",
+        "objective": "Découvrir le versement de liquides et les volumes en millilitres uniquement.",
+        "difficulty": "Débutant",
+        "total_levels": 8,
+        "educational_concepts": [
+          "Manipulation de base",
+          "Notion de plein/vide",
+          "Moitié et double",
+          "Addition simple (10+10, 20+30)",
+          "Capacité et débordement"
+        ],
+
+        "levels": [
+          {
+            "id": "1_1",
+            "internal_id": "premiers-pas-1",
+            "title": "Remplis le Vert!",
+            "subtitle": "Ta première expérience",
+            "goal": "Verse le liquide bleu dans le bécher vert.",
+            "story_intro": "Bienvenue dans ton laboratoire! Pipette la souris va t'apprendre à verser des liquides. Prêt?",
+
+            "difficulty": "Très facile",
+            "estimated_time": "2 minutes",
+            "age_recommendation": "6+ (CP)",
+
+            "scene": {
+              "background": "laboratory_colorful.png",
+              "music": "happy_discovery.mp3",
+              "narrator_voice": "pipette_intro.mp3"
+            },
+
+            "elements": [
+              {
+                "id": "beaker_blue",
+                "type": "beaker",
+                "capacity_ml": 100,
+                "current_volume_ml": 50,
+                "unit_display": "mL",
+                "color": "#3b82f6",
+                "label": "BLEU 50 mL",
+                "position": { "x": 150, "y": 200 },
+                "is_interactive": true,
+                "is_source": true,
+                "visual_aids": {
+                  "show_graduations": true,
+                  "graduation_step_ml": 10,
+                  "graduation_color": "#94a3b8",
+                  "show_fill_animation": true,
+                  "show_label": true
+                }
+              },
+              {
+                "id": "beaker_green",
+                "type": "beaker",
+                "capacity_ml": 100,
+                "current_volume_ml": 0,
+                "unit_display": "mL",
+                "color": "#10b981",
+                "label": "VERT vide",
+                "position": { "x": 350, "y": 200 },
+                "is_interactive": true,
+                "is_target": true,
+                "visual_aids": {
+                  "show_graduations": true,
+                  "graduation_step_ml": 10,
+                  "pulse_when_valid_target": true
+                }
+              }
+            ],
+
+            "success_criteria": [
+              {
+                "type": "exact_volume",
+                "target_beaker_id": "beaker_green",
+                "target_volume_ml": 50,
+                "tolerance_ml": 20,
+                "description": "Le bécher vert doit contenir environ 50 mL"
+              }
+            ],
+
+            "hints": [
+              {
+                "delay_seconds": 0,
+                "text": "💡 Clique sur le bécher bleu, puis sur le vert!",
+                "audio": "hint_1_1_a.mp3",
+                "visual_helper": "arrow_animation_blue_to_green"
+              },
+              {
+                "delay_seconds": 30,
+                "text": "💡 Tu peux aussi glisser le bleu sur le vert avec ta souris!",
+                "audio": "hint_1_1_b.mp3"
+              }
+            ],
+
+            "star_thresholds": {
+              "three_stars": { "max_moves": 1, "description": "Parfait du premier coup!" },
+              "two_stars": { "max_moves": 2, "description": "Très bien!" },
+              "one_star": { "max_moves": 3, "description": "Bravo, tu as réussi!" }
+            },
+
+            "rewards": {
+              "stars": 3,
+              "badge": {
+                "id": "first_pour",
+                "name": "⭐ Premier Versement",
+                "description": "Tu as versé ton premier liquide!"
+              },
+              "unlock": "niveau_1_2"
+            },
+
+            "learning_objectives": [
+              "Comprendre l'action de verser",
+              "Découvrir l'interface du jeu",
+              "Manipulation de base"
+            ]
+          },
+
+          {
+            "id": "1_2",
+            "internal_id": "premiers-pas-2",
+            "title": "Partage en Deux",
+            "subtitle": "La moitié, c'est combien?",
+            "goal": "Divise 100 mL également entre les deux béchers verts.",
+            "story_intro": "Le bécher violet a 100 mL. Partage-le équitablement entre les deux béchers verts!",
+
+            "difficulty": "Facile",
+            "estimated_time": "3 minutes",
+            "age_recommendation": "6-7+ (CP/CE1)",
+
+            "scene": {
+              "background": "laboratory_colorful.png",
+              "music": "thinking_music.mp3"
+            },
+
+            "elements": [
+              {
+                "id": "beaker_purple",
+                "type": "beaker",
+                "capacity_ml": 100,
+                "current_volume_ml": 100,
+                "unit_display": "mL",
+                "color": "#8b5cf6",
+                "label": "VIOLET 100 mL",
+                "position": { "x": 250, "y": 150 },
+                "is_interactive": true,
+                "is_source": true
+              },
+              {
+                "id": "beaker_green_1",
+                "type": "beaker",
+                "capacity_ml": 100,
+                "current_volume_ml": 0,
+                "unit_display": "mL",
+                "color": "#10b981",
+                "label": "VERT 1",
+                "position": { "x": 150, "y": 300 },
+                "is_interactive": true,
+                "is_target": true
+              },
+              {
+                "id": "beaker_green_2",
+                "type": "beaker",
+                "capacity_ml": 100,
+                "current_volume_ml": 0,
+                "unit_display": "mL",
+                "color": "#10b981",
+                "label": "VERT 2",
+                "position": { "x": 350, "y": 300 },
+                "is_interactive": true,
+                "is_target": true
+              }
+            ],
+
+            "success_criteria": [
+              {
+                "type": "equal_volumes",
+                "target_beaker_ids": ["beaker_green_1", "beaker_green_2"],
+                "target_volume_ml": 50,
+                "tolerance_ml": 15,
+                "description": "Chaque bécher vert doit avoir environ 50 mL"
+              }
+            ],
+
+            "hints": [
+              {
+                "delay_seconds": 20,
+                "text": "💡 100 divisé en 2 = 50 dans chaque bécher!",
+                "audio": "hint_1_2_a.mp3"
+              },
+              {
+                "delay_seconds": 60,
+                "text": "💡 Regarde les graduations pour voir 50 mL!",
+                "audio": "hint_1_2_b.mp3",
+                "visual_helper": "highlight_50ml_graduation"
+              }
+            ],
+
+            "star_thresholds": {
+              "three_stars": { "max_moves": 2, "description": "Champion!" },
+              "two_stars": { "max_moves": 3, "description": "Bien joué!" },
+              "one_star": { "max_moves": 5, "description": "Réussi!" }
+            },
+
+            "rewards": {
+              "badge": {
+                "id": "divider",
+                "name": "➗ Partageur",
+                "description": "Tu sais diviser en deux!"
+              }
+            },
+
+            "learning_objectives": [
+              "Comprendre la division par 2",
+              "Notion de moitié",
+              "Égalité de volumes"
+            ]
+          },
+
+          {
+            "id": "1_3",
+            "internal_id": "premiers-pas-3",
+            "title": "Vide Tout!",
+            "subtitle": "Transvase complètement",
+            "goal": "Vide complètement le bécher rouge en utilisant les deux béchers bleus.",
+            "story_intro": "Le bécher rouge a 120 mL. Les béchers bleus peuvent contenir 80 mL chacun. Vide le rouge!",
+
+            "difficulty": "Facile",
+            "estimated_time": "4 minutes",
+            "age_recommendation": "7+ (CE1)",
+
+            "elements": [
+              {
+                "id": "beaker_red",
+                "type": "beaker",
+                "capacity_ml": 150,
+                "current_volume_ml": 120,
+                "unit_display": "mL",
+                "color": "#ef4444",
+                "label": "ROUGE 120 mL",
+                "position": { "x": 250, "y": 150 },
+                "is_interactive": true,
+                "is_source": true
+              },
+              {
+                "id": "beaker_blue_1",
+                "type": "beaker",
+                "capacity_ml": 80,
+                "current_volume_ml": 0,
+                "unit_display": "mL",
+                "color": "#3b82f6",
+                "label": "BLEU 1 (max 80)",
+                "position": { "x": 150, "y": 300 },
+                "is_interactive": true,
+                "is_target": true
+              },
+              {
+                "id": "beaker_blue_2",
+                "type": "beaker",
+                "capacity_ml": 80,
+                "current_volume_ml": 0,
+                "unit_display": "mL",
+                "color": "#3b82f6",
+                "label": "BLEU 2 (max 80)",
+                "position": { "x": 350, "y": 300 },
+                "is_interactive": true,
+                "is_target": true
+              }
+            ],
+
+            "success_criteria": [
+              {
+                "type": "empty_source",
+                "target_beaker_id": "beaker_red",
+                "target_volume_ml": 0,
+                "tolerance_ml": 5,
+                "description": "Le bécher rouge doit être vide"
+              }
+            ],
+
+            "hints": [
+              {
+                "delay_seconds": 20,
+                "text": "💡 Chaque bécher bleu peut contenir 80 mL maximum!",
+                "audio": "hint_1_3_a.mp3"
+              },
+              {
+                "delay_seconds": 60,
+                "text": "💡 80 + 40 = 120! Remplis un bleu à fond, puis l'autre avec le reste!",
+                "audio": "hint_1_3_b.mp3"
+              }
+            ],
+
+            "star_thresholds": {
+              "three_stars": { "max_moves": 2 },
+              "two_stars": { "max_moves": 3 },
+              "one_star": { "max_moves": 5 }
+            },
+
+            "learning_objectives": [
+              "Comprendre la capacité maximale",
+              "Calcul: 80 + 40 = 120",
+              "Planification multi-étapes"
+            ]
+          }
+        ],
+
+        "unlock_requirements": {
+          "initial": "Aucun - Monde de départ",
+          "next_world": {
+            "min_stars": 16,
+            "min_levels_completed": 6,
+            "description": "Obtiens 16 étoiles pour débloquer le Monde 2!"
+          }
+        }
+      },
+
+      {
+        "id": "world_2",
+        "internal_id": "centilitres",
+        "title": "Le Monde des Centilitres",
+        "theme": "Atelier de Conversion",
+        "target_age": "8-9 ans (CE2)",
+        "objective": "Comprendre et convertir entre millilitres (mL) et centilitres (cL).",
+        "difficulty": "Moyen",
+        "total_levels": 7,
+        "educational_concepts": [
+          "Introduction du centilitre (cL)",
+          "Équivalence: 1 cL = 10 mL",
+          "Conversion mL → cL",
+          "Conversion cL → mL",
+          "Unités mixtes (mL + cL)"
+        ],
+
+        "conversion_helper": {
+          "always_visible": true,
+          "content": {
+            "title": "📏 Aide Conversion",
+            "rules": [
+              "1 cL = 10 mL",
+              "10 cL = 100 mL",
+              "50 mL = 5 cL"
+            ]
+          }
+        },
+
+        "levels": [
+          {
+            "id": "2_1",
+            "internal_id": "centilitres-1",
+            "title": "Découvre le Centilitre",
+            "subtitle": "Une nouvelle unité!",
+            "goal": "Verse 50 mL dans le bécher gradué en cL. Combien de cL ça fait?",
+            "story_intro": "Les scientifiques utilisent aussi les CENTILITRES (cL). Découvre cette unité magique!",
+
+            "difficulty": "Facile",
+            "estimated_time": "3 minutes",
+            "age_recommendation": "8+ (CE2)",
+
+            "elements": [
+              {
+                "id": "beaker_ml",
+                "type": "beaker",
+                "capacity_ml": 100,
+                "current_volume_ml": 50,
+                "unit_display": "mL",
+                "color": "#3b82f6",
+                "label": "50 mL",
+                "position": { "x": 150, "y": 200 },
+                "is_interactive": true
+              },
+              {
+                "id": "beaker_cl",
+                "type": "beaker",
+                "capacity_ml": 100,
+                "capacity_display": "10 cL",
+                "current_volume_ml": 0,
+                "unit_display": "cL",
+                "color": "#10b981",
+                "label": "__ cL",
+                "position": { "x": 350, "y": 200 },
+                "is_interactive": true,
+                "visual_aids": {
+                  "show_graduations": true,
+                  "graduation_labels": ["1 cL", "2 cL", "3 cL", "4 cL", "5 cL", "6 cL", "7 cL", "8 cL", "9 cL", "10 cL"],
+                  "highlight_target": "5 cL"
+                }
+              }
+            ],
+
+            "success_criteria": [
+              {
+                "type": "exact_volume",
+                "target_beaker_id": "beaker_cl",
+                "target_volume_ml": 50,
+                "target_display": "5 cL",
+                "tolerance_ml": 10,
+                "description": "Le bécher vert doit contenir 5 cL (= 50 mL)"
+              }
+            ],
+
+            "hints": [
+              {
+                "delay_seconds": 0,
+                "text": "💡 Regarde bien: 1 cL = 10 mL!",
+                "audio": "hint_2_1_a.mp3"
+              },
+              {
+                "delay_seconds": 30,
+                "text": "💡 Donc 50 mL = 5 cL! (50 ÷ 10 = 5)",
+                "audio": "hint_2_1_b.mp3",
+                "visual_helper": "conversion_animation_ml_to_cl"
+              }
+            ],
+
+            "star_thresholds": {
+              "three_stars": { "max_moves": 1 },
+              "two_stars": { "max_moves": 2 },
+              "one_star": { "max_moves": 3 }
+            },
+
+            "rewards": {
+              "badge": {
+                "id": "cl_discoverer",
+                "name": "🧪 Découvreur de cL",
+                "description": "Tu connais les centilitres!"
+              }
+            },
+
+            "learning_objectives": [
+              "Découvrir l'unité centilitre (cL)",
+              "Comprendre: 1 cL = 10 mL",
+              "Première conversion mL → cL"
+            ]
+          },
+
+          {
+            "id": "2_2",
+            "internal_id": "centilitres-2",
+            "title": "Unités Mélangées",
+            "subtitle": "mL + cL ensemble!",
+            "goal": "Combine 120 mL et 6 cL dans le grand bécher.",
+            "story_intro": "Parfois, on mélange les unités! Combine mL et cL dans le même bécher.",
+
+            "difficulty": "Moyen",
+            "estimated_time": "4 minutes",
+            "age_recommendation": "8-9+ (CE2)",
+
+            "elements": [
+              {
+                "id": "beaker_ml",
+                "type": "beaker",
+                "capacity_ml": 150,
+                "current_volume_ml": 120,
+                "unit_display": "mL",
+                "color": "#3b82f6",
+                "label": "120 mL",
+                "position": { "x": 150, "y": 150 },
+                "is_interactive": true
+              },
+              {
+                "id": "beaker_cl",
+                "type": "beaker",
+                "capacity_ml": 80,
+                "capacity_display": "8 cL",
+                "current_volume_ml": 60,
+                "current_display": "6 cL",
+                "unit_display": "cL",
+                "color": "#10b981",
+                "label": "6 cL",
+                "position": { "x": 350, "y": 150 },
+                "is_interactive": true
+              },
+              {
+                "id": "beaker_target",
+                "type": "beaker",
+                "capacity_ml": 200,
+                "current_volume_ml": 0,
+                "unit_display": "mL",
+                "color": "#8b5cf6",
+                "label": "GRAND (vide)",
+                "position": { "x": 250, "y": 300 },
+                "is_interactive": true
+              }
+            ],
+
+            "success_criteria": [
+              {
+                "type": "exact_volume",
+                "target_beaker_id": "beaker_target",
+                "target_volume_ml": 180,
+                "tolerance_ml": 10,
+                "description": "Le grand bécher doit contenir 180 mL (120 mL + 60 mL)"
+              }
+            ],
+
+            "hints": [
+              {
+                "delay_seconds": 20,
+                "text": "💡 N'oublie pas: 6 cL = 60 mL!",
+                "audio": "hint_2_2_a.mp3"
+              },
+              {
+                "delay_seconds": 60,
+                "text": "💡 120 mL + 60 mL = 180 mL au total!",
+                "audio": "hint_2_2_b.mp3"
+              }
+            ],
+
+            "star_thresholds": {
+              "three_stars": { "max_moves": 2 },
+              "two_stars": { "max_moves": 3 },
+              "one_star": { "max_moves": 5 }
+            },
+
+            "learning_objectives": [
+              "Manipuler mL et cL ensemble",
+              "Conversion mentale: 6 cL = 60 mL",
+              "Addition avec conversion"
+            ]
+          }
+        ],
+
+        "unlock_requirements": {
+          "previous_world": {
+            "world_id": "world_1",
+            "min_stars": 16,
+            "description": "Complète le Monde 1 avec 16 étoiles minimum"
+          },
+          "age_gate": {
+            "min_age": 8,
+            "school_level": "CE2",
+            "message": "Ce monde est recommandé pour les élèves de CE2 et plus."
+          }
+        }
+      },
+
+      {
+        "id": "world_3",
+        "internal_id": "litres",
+        "title": "L'Univers des Litres",
+        "theme": "Grand Laboratoire",
+        "target_age": "9-10 ans (CM1)",
+        "objective": "Maîtriser les conversions entre mL, cL et L (triangle complet).",
+        "difficulty": "Moyen à Difficile",
+        "total_levels": 8,
+        "educational_concepts": [
+          "Introduction du litre (L)",
+          "Équivalence: 1 L = 1000 mL",
+          "Équivalence: 1 L = 100 cL (NOUVEAU!)",
+          "Triangle: mL ↔ cL ↔ L",
+          "Volumes décimaux (0.5 L, 1.25 L)",
+          "Conversions multiples"
+        ],
+
+        "conversion_triangle": {
+          "always_visible": true,
+          "interactive": true,
+          "content": {
+            "title": "🔺 Triangle Magique",
+            "vertices": [
+              { "unit": "1 L", "position": "top" },
+              { "unit": "100 cL", "position": "bottom_left" },
+              { "unit": "1000 mL", "position": "bottom_right" }
+            ],
+            "edges": [
+              { "from": "1 L", "to": "100 cL", "label": "÷100" },
+              { "from": "1 L", "to": "1000 mL", "label": "×1000" },
+              { "from": "100 cL", "to": "1000 mL", "label": "1 cL = 10 mL" }
+            ]
+          }
+        },
+
+        "levels": [
+          {
+            "id": "3_1",
+            "internal_id": "litres-1",
+            "title": "Découvre le Litre",
+            "subtitle": "La grande unité!",
+            "goal": "Verse 500 mL dans la bouteille de 1 L. C'est combien de litres?",
+            "story_intro": "Les bouteilles d'eau font souvent 1 LITRE (1 L). C'est une GRANDE quantité!",
+
+            "difficulty": "Facile",
+            "estimated_time": "3 minutes",
+            "age_recommendation": "9+ (CM1)",
+
+            "elements": [
+              {
+                "id": "beaker_ml",
+                "type": "beaker",
+                "capacity_ml": 1000,
+                "current_volume_ml": 500,
+                "unit_display": "mL",
+                "color": "#3b82f6",
+                "label": "500 mL",
+                "position": { "x": 150, "y": 200 },
+                "is_interactive": true
+              },
+              {
+                "id": "bottle_l",
+                "type": "bottle",
+                "capacity_ml": 1000,
+                "capacity_display": "1 L",
+                "current_volume_ml": 0,
+                "unit_display": "L",
+                "color": "#10b981",
+                "label": "Bouteille 1 L",
+                "position": { "x": 350, "y": 200 },
+                "is_interactive": true,
+                "visual_aids": {
+                  "show_half_mark": true,
+                  "half_mark_label": "0.5 L (demi-litre)"
+                }
+              }
+            ],
+
+            "success_criteria": [
+              {
+                "type": "exact_volume",
+                "target_beaker_id": "bottle_l",
+                "target_volume_ml": 500,
+                "target_display": "0.5 L",
+                "tolerance_ml": 5,
+                "description": "La bouteille doit contenir 0.5 L (un demi-litre)"
+              }
+            ],
+
+            "hints": [
+              {
+                "delay_seconds": 0,
+                "text": "💡 1 L = 1000 mL, donc 500 mL = ?",
+                "audio": "hint_3_1_a.mp3"
+              },
+              {
+                "delay_seconds": 30,
+                "text": "💡 500 mL = 0.5 L = un demi-litre!",
+                "audio": "hint_3_1_b.mp3",
+                "visual_helper": "highlight_half_liter_mark"
+              }
+            ],
+
+            "star_thresholds": {
+              "three_stars": { "max_moves": 1 },
+              "two_stars": { "max_moves": 2 },
+              "one_star": { "max_moves": 3 }
+            },
+
+            "rewards": {
+              "badge": {
+                "id": "liter_discoverer",
+                "name": "🍾 Découvreur de Litres",
+                "description": "Tu connais le litre!"
+              }
+            },
+
+            "learning_objectives": [
+              "Découvrir l'unité litre (L)",
+              "Comprendre: 1 L = 1000 mL",
+              "Notion de demi-litre (0.5 L)"
+            ]
+          },
+
+          {
+            "id": "3_3",
+            "internal_id": "litres-3",
+            "title": "Le Triangle Complet",
+            "subtitle": "Dernière pièce du puzzle!",
+            "goal": "Découvre combien de cL font 1 L en versant 50 cL dans la bouteille.",
+            "story_intro": "Tu connais mL→cL et mL→L. Mais combien de cL dans 1 L? À toi de découvrir!",
+
+            "difficulty": "Moyen",
+            "estimated_time": "5 minutes",
+            "age_recommendation": "9-10+ (CM1)",
+
+            "pre_level_lesson": {
+              "type": "interactive_tutorial",
+              "title": "🔺 Le Triangle Magique",
+              "content": [
+                {
+                  "step": 1,
+                  "text": "Tu sais déjà:",
+                  "display": "1 cL = 10 mL ✅"
+                },
+                {
+                  "step": 2,
+                  "text": "Tu sais aussi:",
+                  "display": "1 L = 1000 mL ✅"
+                },
+                {
+                  "step": 3,
+                  "text": "Mais il manque un lien! 🤔",
+                  "display": "1 L = ? cL"
+                },
+                {
+                  "step": 4,
+                  "text": "Calcule:",
+                  "display": "1 L = 1000 mL\n1 cL = 10 mL\nDonc 1 L = 1000 ÷ 10 = ?"
+                },
+                {
+                  "step": 5,
+                  "text": "Découvre-le en jouant!",
+                  "display_animation": "triangle_completion"
+                }
+              ]
+            },
+
+            "elements": [
+              {
+                "id": "beaker_cl",
+                "type": "beaker",
+                "capacity_ml": 100,
+                "capacity_display": "10 cL",
+                "current_volume_ml": 50,
+                "current_display": "5 cL",
+                "unit_display": "cL",
+                "color": "#f59e0b",
+                "label": "5 cL",
+                "position": { "x": 150, "y": 200 },
+                "is_interactive": true
+              },
+              {
+                "id": "bottle_l",
+                "type": "bottle",
+                "capacity_ml": 1000,
+                "capacity_display": "1 L",
+                "current_volume_ml": 0,
+                "unit_display": "L",
+                "color": "#10b981",
+                "label": "Bouteille 1 L",
+                "position": { "x": 350, "y": 200 },
+                "is_interactive": true
+              }
+            ],
+
+            "success_criteria": [
+              {
+                "type": "exact_volume",
+                "target_beaker_id": "bottle_l",
+                "target_volume_ml": 50,
+                "target_display": "0.05 L (5 cL)",
+                "tolerance_ml": 5,
+                "description": "Comprendre que 5 cL = 0.05 L"
+              }
+            ],
+
+            "post_level_revelation": {
+              "type": "educational_popup",
+              "title": "🎉 Triangle Complété!",
+              "content": "BRAVO! Tu as découvert: 100 cL = 1 L\n\nLe triangle est maintenant complet:\n1 L = 100 cL = 1000 mL",
+              "visual": "completed_triangle_animation.gif"
+            },
+
+            "hints": [
+              {
+                "delay_seconds": 30,
+                "text": "💡 Si 10 mL = 1 cL, combien de cL dans 1000 mL?",
+                "audio": "hint_3_3_a.mp3"
+              },
+              {
+                "delay_seconds": 90,
+                "text": "💡 1000 ÷ 10 = 100! Donc 1 L = 100 cL!",
+                "audio": "hint_3_3_b.mp3",
+                "visual_helper": "calculation_animation"
+              }
+            ],
+
+            "star_thresholds": {
+              "three_stars": { "max_moves": 1 },
+              "two_stars": { "max_moves": 2 },
+              "one_star": { "max_moves": 3 }
+            },
+
+            "rewards": {
+              "badge": {
+                "id": "triangle_master",
+                "name": "🔺 Maître du Triangle",
+                "description": "Tu as complété le triangle mL ↔ cL ↔ L!"
+              }
+            },
+
+            "learning_objectives": [
+              "Découvrir: 1 L = 100 cL",
+              "Compléter le triangle de conversion",
+              "Maîtriser les 3 unités ensemble"
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "world_4",
+        "internal_id": "expert",
+        "title": "Le Laboratoire des Experts",
+        "theme": "Situations Réelles",
+        "target_age": "10-11 ans (CM2)",
+        "objective": "Appliquer les conversions dans des contextes pratiques et résoudre des défis complexes.",
+        "difficulty": "Difficile à Expert",
+        "total_levels": 7,
+        "educational_concepts": [
+          "Contextes réels (recettes, expériences)",
+          "Optimisation (moins de mouvements)",
+          "Précision accrue (±2 mL)",
+          "Problèmes multi-étapes",
+          "Mode chronométré (optionnel)"
+        ],
+
+        "special_features": {
+          "timed_mode": {
+            "available": true,
+            "description": "Mode chrono optionnel pour se challenger"
+          },
+          "leaderboard": {
+            "enabled": true,
+            "criteria": ["fewest_moves", "fastest_time", "most_stars"]
+          }
+        },
+
+        "levels": [
+          {
+            "id": "4_1",
+            "internal_id": "expert-1",
+            "title": "Le Gâteau au Chocolat",
+            "subtitle": "Recette pour 6 personnes",
+            "goal": "Ajuste les quantités de la recette pour 6 personnes (×1.5).",
+            "story_intro": "Tu prépares un gâteau! La recette est pour 4 personnes, mais tu en reçois 6. Ajuste les ingrédients!",
+
+            "difficulty": "Moyen",
+            "estimated_time": "6 minutes",
+            "age_recommendation": "10+ (CM2)",
+
+            "context": {
+              "type": "real_world_scenario",
+              "scenario": "cuisine",
+              "recipe": {
+                "name": "Gâteau au Chocolat",
+                "serves": 4,
+                "ingredients": [
+                  { "name": "Lait", "quantity": 200, "unit": "mL" },
+                  { "name": "Crème", "quantity": 15, "unit": "cL" },
+                  { "name": "Huile", "quantity": 0.1, "unit": "L" }
+                ],
+                "adjustment_factor": 1.5,
+                "target_serves": 6
+              }
+            },
+
+            "elements": [
+              {
+                "id": "ingredient_milk",
+                "type": "ingredient_bottle",
+                "name": "Lait",
+                "capacity_ml": 500,
+                "current_volume_ml": 500,
+                "unit_display": "mL",
+                "color": "#ffffff",
+                "label": "Lait (beaucoup)",
+                "position": { "x": 100, "y": 100 },
+                "is_interactive": true
+              },
+              {
+                "id": "ingredient_cream",
+                "type": "ingredient_bottle",
+                "name": "Crème",
+                "capacity_ml": 250,
+                "capacity_display": "25 cL",
+                "current_volume_ml": 250,
+                "unit_display": "cL",
+                "color": "#fff8dc",
+                "label": "Crème",
+                "position": { "x": 250, "y": 100 },
+                "is_interactive": true
+              },
+              {
+                "id": "ingredient_oil",
+                "type": "ingredient_bottle",
+                "name": "Huile",
+                "capacity_ml": 1000,
+                "capacity_display": "1 L",
+                "current_volume_ml": 1000,
+                "unit_display": "L",
+                "color": "#ffd700",
+                "label": "Huile",
+                "position": { "x": 400, "y": 100 },
+                "is_interactive": true
+              },
+              {
+                "id": "measuring_cup_milk",
+                "type": "measuring_cup",
+                "name": "Doseur Lait",
+                "capacity_ml": 350,
+                "target_volume_ml": 300,
+                "current_volume_ml": 0,
+                "unit_display": "mL",
+                "color": "#3b82f6",
+                "label": "Lait: besoin de 300 mL",
+                "position": { "x": 100, "y": 300 },
+                "is_interactive": true,
+                "show_target_line": true
+              },
+              {
+                "id": "measuring_cup_cream",
+                "type": "measuring_cup",
+                "name": "Doseur Crème",
+                "capacity_ml": 250,
+                "capacity_display": "25 cL",
+                "target_volume_ml": 225,
+                "target_display": "22.5 cL",
+                "current_volume_ml": 0,
+                "unit_display": "cL",
+                "color": "#10b981",
+                "label": "Crème: besoin de 22.5 cL",
+                "position": { "x": 250, "y": 300 },
+                "is_interactive": true,
+                "show_target_line": true
+              },
+              {
+                "id": "measuring_cup_oil",
+                "type": "measuring_cup",
+                "name": "Doseur Huile",
+                "capacity_ml": 200,
+                "capacity_display": "0.2 L",
+                "target_volume_ml": 150,
+                "target_display": "0.15 L",
+                "current_volume_ml": 0,
+                "unit_display": "L",
+                "color": "#f59e0b",
+                "label": "Huile: besoin de 0.15 L",
+                "position": { "x": 400, "y": 300 },
+                "is_interactive": true,
+                "show_target_line": true
+              }
+            ],
+
+            "success_criteria": [
+              {
+                "type": "exact_volume",
+                "target_beaker_id": "measuring_cup_milk",
+                "target_volume_ml": 300,
+                "tolerance_ml": 10,
+                "description": "200 × 1.5 = 300 mL de lait"
+              },
+              {
+                "type": "exact_volume",
+                "target_beaker_id": "measuring_cup_cream",
+                "target_volume_ml": 225,
+                "target_display": "22.5 cL",
+                "tolerance_ml": 10,
+                "description": "15 × 1.5 = 22.5 cL de crème"
+              },
+              {
+                "type": "exact_volume",
+                "target_beaker_id": "measuring_cup_oil",
+                "target_volume_ml": 150,
+                "target_display": "0.15 L",
+                "tolerance_ml": 5,
+                "description": "0.1 × 1.5 = 0.15 L d'huile"
+              }
+            ],
+
+            "hints": [
+              {
+                "delay_seconds": 40,
+                "text": "💡 Calculs nécessaires:\nLait: 200 × 1.5 = 300 mL\nCrème: 15 × 1.5 = 22.5 cL\nHuile: 0.1 × 1.5 = 0.15 L",
+                "audio": "hint_4_1_a.mp3"
+              },
+              {
+                "delay_seconds": 120,
+                "text": "💡 N'oublie pas les conversions!\n22.5 cL = 225 mL\n0.15 L = 150 mL",
+                "audio": "hint_4_1_b.mp3"
+              }
+            ],
+
+            "star_thresholds": {
+              "three_stars": { "max_moves": 3, "description": "Chef étoilé!" },
+              "two_stars": { "max_moves": 5, "description": "Bon cuisinier!" },
+              "one_star": { "max_moves": 8, "description": "Recette réussie!" }
+            },
+
+            "rewards": {
+              "badge": {
+                "id": "master_chef",
+                "name": "👨‍🍳 Chef des Volumes",
+                "description": "Tu maîtrises les proportions en cuisine!"
+              }
+            },
+
+            "learning_objectives": [
+              "Appliquer les conversions en contexte réel",
+              "Calcul de proportions (×1.5)",
+              "Utiliser les 3 unités simultanément"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "app": {
+    "title": "Beaker Academy",
+    "subtitle": "Learn while having fun"
+  },
+  "navigation": {
+    "home": "Home",
+    "levels": "Levels",
+    "back": "Back",
+    "next": "Next",
+    "backToWorlds": "Back to worlds"
+  },
+  "actions": {
+    "start": "Start",
+    "restart": "Restart",
+    "continue": "Continue",
+    "reset": "Reset",
+    "hint": "Hint",
+    "close": "Close"
+  },
+  "game": {
+    "moves": "Moves",
+    "moves_count": "{{count}} move",
+    "moves_count_plural": "{{count}} moves",
+    "pours": "Pours:",
+    "optimal": "optimal",
+    "stars": "Stars",
+    "success": "Success!",
+    "level": "Level",
+    "world": "World",
+    "objective": "Objective",
+    "loading": "Loading level...",
+    "muteSound": "Mute sound",
+    "enableSound": "Enable sound",
+    "units": {
+      "mL": "ml",
+      "cL": "cl",
+      "L": "l"
+    },
+    "difficulty": {
+      "beginner": "Beginner",
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard",
+      "expert": "Expert"
+    }
+  },
+  "successModal": {
+    "congratulations": "Congratulations!",
+    "levelComplete": "Level complete!",
+    "youEarned": "You earned",
+    "stars_count": "{{count}} star",
+    "stars_count_plural": "{{count}} stars",
+    "in": "in",
+    "greatJob": "Great job!",
+    "goodJob": "Good job!",
+    "wellDone": "Well done!",
+    "canDoBetter": "You can do better!",
+    "perfect": "Perfect! 🎉",
+    "excellent": "Excellent! 👏",
+    "bravo": "Bravo! 🌟",
+    "levelCompleted": "Level {{number}} completed",
+    "movesUsed": "Pours used:",
+    "optimal": "Optimal:",
+    "optimalPerformance": "Optimal performance! 🎯",
+    "nextLevel": "Next Level",
+    "home": "Home",
+    "levels": "Levels"
+  },
+  "hintModal": {
+    "title": "💡 Hint",
+    "gotIt": "Got it!",
+    "hintNumber": "Hint {{current}}/{{total}}",
+    "nextHint": "Next Hint"
+  },
+  "errors": {
+    "worldNotFound": "World not found",
+    "levelNotFound": "Level not found",
+    "loadingError": "Loading error"
+  },
+  "home": {
+    "welcome": "Welcome to",
+    "subtitle": "An interactive platform to learn mathematics while having fun",
+    "chooseModule": "Choose a module to start your learning",
+    "newModules": "New modules added regularly!",
+    "comingSoon": "Coming soon",
+    "startAdventure": "Start the adventure",
+    "stats": {
+      "totalStars": "Total stars",
+      "levelsCompleted": "Levels completed",
+      "progress": "Progress"
+    },
+    "modules": {
+      "volume": {
+        "title": "Volume Module",
+        "description": "Learn to measure and convert volumes with interactive beakers"
+      },
+      "geometry": {
+        "title": "Geometry Module",
+        "description": "Discover shapes and calculate areas and perimeters"
+      },
+      "fractions": {
+        "title": "Fractions Module",
+        "description": "Master fractions with visual and interactive exercises"
+      }
+    }
+  }
+}

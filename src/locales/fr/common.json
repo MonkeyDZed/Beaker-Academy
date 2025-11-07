@@ -1,0 +1,108 @@
+{
+  "app": {
+    "title": "Beaker Academy",
+    "subtitle": "Apprends en t'amusant"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "levels": "Niveaux",
+    "back": "Retour",
+    "next": "Suivant",
+    "backToWorlds": "Retour aux mondes"
+  },
+  "actions": {
+    "start": "Commencer",
+    "restart": "Recommencer",
+    "continue": "Continuer",
+    "reset": "Réinitialiser",
+    "hint": "Indice",
+    "close": "Fermer"
+  },
+  "game": {
+    "moves": "Coups",
+    "moves_count": "{{count}} coup",
+    "moves_count_plural": "{{count}} coups",
+    "pours": "Versements:",
+    "optimal": "optimal",
+    "stars": "Étoiles",
+    "success": "Réussi !",
+    "level": "Niveau",
+    "world": "Monde",
+    "objective": "Objectif",
+    "loading": "Chargement du niveau...",
+    "muteSound": "Couper le son",
+    "enableSound": "Activer le son",
+    "units": {
+      "mL": "ml",
+      "cL": "cl",
+      "L": "l"
+    },
+    "difficulty": {
+      "beginner": "Débutant",
+      "easy": "Facile",
+      "medium": "Moyen",
+      "hard": "Difficile",
+      "expert": "Expert"
+    }
+  },
+  "successModal": {
+    "congratulations": "Félicitations !",
+    "levelComplete": "Niveau terminé !",
+    "youEarned": "Tu as gagné",
+    "stars_count": "{{count}} étoile",
+    "stars_count_plural": "{{count}} étoiles",
+    "in": "en",
+    "greatJob": "Excellent travail !",
+    "goodJob": "Bon travail !",
+    "wellDone": "Bien joué !",
+    "canDoBetter": "Tu peux faire mieux !",
+    "perfect": "Parfait ! 🎉",
+    "excellent": "Excellent ! 👏",
+    "bravo": "Bravo ! 🌟",
+    "levelCompleted": "Niveau {{number}} terminé",
+    "movesUsed": "Versements utilisés:",
+    "optimal": "Optimal:",
+    "optimalPerformance": "Performance optimale ! 🎯",
+    "nextLevel": "Niveau Suivant",
+    "home": "Accueil",
+    "levels": "Niveaux"
+  },
+  "hintModal": {
+    "title": "💡 Indice",
+    "gotIt": "Compris !",
+    "hintNumber": "Indice {{current}}/{{total}}",
+    "nextHint": "Indice Suivant"
+  },
+  "errors": {
+    "worldNotFound": "Monde introuvable",
+    "levelNotFound": "Niveau introuvable",
+    "loadingError": "Erreur de chargement"
+  },
+  "home": {
+    "welcome": "Bienvenue à",
+    "subtitle": "Une plateforme interactive pour apprendre les mathématiques en s'amusant",
+    "chooseModule": "Choisis un module pour commencer ton apprentissage",
+    "newModules": "Nouveaux modules ajoutés régulièrement !",
+    "comingSoon": "Bientôt disponible",
+    "startAdventure": "Commencer l'aventure",
+    "stats": {
+      "totalStars": "Étoiles totales",
+      "levelsCompleted": "Niveaux complétés",
+      "progress": "Progression"
+    },
+    "modules": {
+      "volume": {
+        "title": "Module Volume",
+        "description": "Apprends à mesurer et convertir les volumes avec des béchers interactifs"
+      },
+      "geometry": {
+        "title": "Module Géométrie",
+        "description": "Découvre les formes et calcule les aires et périmètres"
+      },
+      "fractions": {
+        "title": "Module Fractions",
+        "description": "Maîtrise les fractions avec des exercices visuels et interactifs"
+      }
+    }
+  }
+}

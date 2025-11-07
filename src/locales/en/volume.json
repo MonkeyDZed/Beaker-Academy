@@ -1,0 +1,27 @@
+{
+  "module": {
+    "title": "Volume Module",
+    "description": "Choose a world to start your adventure!"
+  },
+  "worlds": {
+    "discovery": {
+      "name": "The Milliliter Explorers",
+      "description": "Discover milliliters and learn to measure"
+    },
+    "conversions": {
+      "name": "The Centiliter Knights",
+      "description": "Master centiliters and conversions"
+    },
+    "litres": {
+      "name": "The Liter Adventurers",
+      "description": "Explore liters and large volumes"
+    },
+    "mastery": {
+      "name": "The Master Measurer's Lab",
+      "description": "Become an expert in volume measurements"
+    }
+  },
+  "levels": {
+    "selectLevel": "Choose a level to start!"
+  }
+}

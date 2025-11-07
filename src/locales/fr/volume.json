@@ -1,0 +1,27 @@
+{
+  "module": {
+    "title": "Module Volume",
+    "description": "Choisis un monde pour commencer ton aventure !"
+  },
+  "worlds": {
+    "discovery": {
+      "name": "Les Explorateurs du Millilitre",
+      "description": "Découvre les millilitres et apprends à mesurer"
+    },
+    "conversions": {
+      "name": "Les Chevaliers du Centilitre",
+      "description": "Maîtrise les centilitres et les conversions"
+    },
+    "litres": {
+      "name": "Les Aventuriers du Litre",
+      "description": "Explore les litres et les grands volumes"
+    },
+    "mastery": {
+      "name": "Le Labo du Maître des Mesures",
+      "description": "Deviens un expert des mesures de volume"
+    }
+  },
+  "levels": {
+    "selectLevel": "Choisis un niveau pour commencer !"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "app": {
+    "title": "أكاديمية الكؤوس",
+    "subtitle": "تعلم وأنت تلعب"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "levels": "المستويات",
+    "back": "رجوع",
+    "next": "التالي",
+    "backToWorlds": "العودة إلى العوالم"
+  },
+  "actions": {
+    "start": "ابدأ",
+    "restart": "إعادة البدء",
+    "continue": "متابعة",
+    "reset": "إعادة تعيين",
+    "hint": "تلميح",
+    "close": "إغلاق"
+  },
+  "game": {
+    "moves": "الحركات",
+    "moves_count": "{{count}} حركة",
+    "moves_count_plural": "{{count}} حركات",
+    "pours": "الصبات:",
+    "optimal": "الأمثل",
+    "stars": "النجوم",
+    "success": "نجاح!",
+    "level": "المستوى",
+    "world": "العالم",
+    "objective": "الهدف",
+    "loading": "جاري تحميل المستوى...",
+    "muteSound": "كتم الصوت",
+    "enableSound": "تفعيل الصوت",
+    "units": {
+      "mL": "مل",
+      "cL": "سل",
+      "L": "ل"
+    },
+    "difficulty": {
+      "beginner": "مبتدئ",
+      "easy": "سهل",
+      "medium": "متوسط",
+      "hard": "صعب",
+      "expert": "خبير"
+    }
+  },
+  "successModal": {
+    "congratulations": "تهانينا!",
+    "levelComplete": "المستوى مكتمل!",
+    "youEarned": "لقد ربحت",
+    "stars_count": "{{count}} نجمة",
+    "stars_count_plural": "{{count}} نجوم",
+    "in": "في",
+    "greatJob": "عمل رائع!",
+    "goodJob": "عمل جيد!",
+    "wellDone": "أحسنت!",
+    "canDoBetter": "يمكنك أن تفعل أفضل!",
+    "perfect": "ممتاز! 🎉",
+    "excellent": "رائع! 👏",
+    "bravo": "أحسنت! 🌟",
+    "levelCompleted": "المستوى {{number}} مكتمل",
+    "movesUsed": "الصبات المستخدمة:",
+    "optimal": "الأمثل:",
+    "optimalPerformance": "أداء مثالي! 🎯",
+    "nextLevel": "المستوى التالي",
+    "home": "الرئيسية",
+    "levels": "المستويات"
+  },
+  "hintModal": {
+    "title": "💡 تلميح",
+    "gotIt": "فهمت!",
+    "hintNumber": "تلميح {{current}}/{{total}}",
+    "nextHint": "التلميح التالي"
+  },
+  "errors": {
+    "worldNotFound": "العالم غير موجود",
+    "levelNotFound": "المستوى غير موجود",
+    "loadingError": "خطأ في التحميل"
+  },
+  "home": {
+    "welcome": "مرحباً بك في",
+    "subtitle": "منصة تفاعلية لتعلم الرياضيات بطريقة ممتعة",
+    "chooseModule": "اختر وحدة لبدء التعلم",
+    "newModules": "وحدات جديدة تضاف بانتظام!",
+    "comingSoon": "قريباً",
+    "startAdventure": "ابدأ المغامرة",
+    "stats": {
+      "totalStars": "إجمالي النجوم",
+      "levelsCompleted": "المستويات المكتملة",
+      "progress": "التقدم"
+    },
+    "modules": {
+      "volume": {
+        "title": "وحدة الحجم",
+        "description": "تعلم قياس وتحويل الحجوم مع الكؤوس التفاعلية"
+      },
+      "geometry": {
+        "title": "وحدة الهندسة",
+        "description": "اكتشف الأشكال واحسب المساحات والمحيطات"
+      },
+      "fractions": {
+        "title": "وحدة الكسور",
+        "description": "أتقن الكسور مع تمارين مرئية وتفاعلية"
+      }
+    }
+  }
+}

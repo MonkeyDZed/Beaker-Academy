@@ -1,0 +1,172 @@
+{
+  "world1": {
+    "level1": {
+      "title": "Le Premier Bécher",
+      "objective": "Verse 50 mL dans le bécher B",
+      "hints": [
+        "Clique sur un bécher et fais-le glisser vers un autre pour verser",
+        "Regarde bien les graduations pour mesurer 50 mL"
+      ]
+    },
+    "level2": {
+      "title": "Le Partage de l'Eau",
+      "objective": "Répartis équitablement l'eau entre les deux béchers",
+      "hints": [
+        "Il faut que les deux béchers aient la même quantité",
+        "100 mL ÷ 2 = 50 mL dans chaque bécher"
+      ]
+    },
+    "level3": {
+      "title": "Trois Verres",
+      "objective": "Répartis l'eau également entre les trois verres",
+      "hints": [
+        "150 mL ÷ 3 = ?",
+        "Chaque verre doit avoir 50 mL"
+      ]
+    },
+    "level4": {
+      "title": "Qui a le plus ?",
+      "objective": "Remplir le bécher orange avec les deux autres béchers",
+      "hints": [
+        "Compare les hauteurs de liquide dans chaque bécher",
+        "30 mL + 60 mL = 90 mL"
+      ]
+    },
+    "level5": {
+      "title": "Additionnons !",
+      "objective": "Combine tous les liquides dans le grand bécher",
+      "hints": [
+        "Verse tous les petits béchers dans le grand",
+        "20 + 30 + 50 = 100 mL"
+      ]
+    }
+  },
+  "world2": {
+    "level1": {
+      "title": "Le Mystère du cL",
+      "objective": "Découvrir le centilitre : 1 cL = 10 mL",
+      "hints": [
+        "Observe : 10 mL = 1 cL",
+        "Les centilitres sont une autre façon de mesurer"
+      ]
+    },
+    "level2": {
+      "title": "Compter en cL",
+      "objective": "Convertir 50 mL en centilitres",
+      "hints": [
+        "50 mL = ? cL",
+        "10 mL = 1 cL, donc 50 mL = 5 cL"
+      ]
+    },
+    "level3": {
+      "title": "Retour aux mL",
+      "objective": "Pratiquer la conversion cL → mL",
+      "hints": [
+        "8 cL = ? mL",
+        "1 cL = 10 mL, donc 8 cL = 80 mL"
+      ]
+    },
+    "level4": {
+      "title": "La Double Carafe",
+      "objective": "Mélanger différentes unités (mL et cL)",
+      "hints": [
+        "Convertis tout en mL d'abord",
+        "30 mL + 4 cL (40 mL) = 70 mL"
+      ]
+    },
+    "level5": {
+      "title": "Le Cocktail Magique",
+      "objective": "Recette complexe avec mL et cL",
+      "hints": [
+        "Additionne tout dans le bon ordre",
+        "25 mL + 3 cL + 2 cL = 75 mL"
+      ]
+    }
+  },
+  "world3": {
+    "level1": {
+      "title": "Découverte du Litre",
+      "objective": "Comprendre qu'1 L = 1000 mL = 100 cL",
+      "hints": [
+        "Le litre est une grande unité",
+        "1 L = 1000 mL = 100 cL"
+      ]
+    },
+    "level2": {
+      "title": "Les Grands Récipients",
+      "objective": "Remplir une bouteille de 1 L",
+      "hints": [
+        "Verse tous les petits récipients dans la bouteille",
+        "100 mL + 50 mL + 50 mL = 200 mL... continue !"
+      ]
+    },
+    "level3": {
+      "title": "Le Triangle des Mesures",
+      "objective": "Faire le lien entre les trois unités : mL, cL et L",
+      "hints": [
+        "500 mL = ? cL = ? L",
+        "500 mL = 50 cL = 0,5 L (un demi-litre)"
+      ]
+    },
+    "level4": {
+      "title": "Partage d'un Litre",
+      "objective": "Partager 1 L en parties égales",
+      "hints": [
+        "1 L à diviser entre 4 verres",
+        "1000 mL ÷ 4 = 250 mL par verre"
+      ]
+    },
+    "level5": {
+      "title": "La Recette du Goûter",
+      "objective": "Préparer une recette avec différentes unités",
+      "hints": [
+        "Additionne : 20 mL + 15 cL + 0,1 L",
+        "Convertis tout en mL : 20 + 150 + 100 = 270 mL"
+      ]
+    }
+  },
+  "world4": {
+    "level1": {
+      "title": "La Potion Précise",
+      "objective": "Créer une potion avec des mesures exactes",
+      "hints": [
+        "Chaque ingrédient compte !",
+        "250 mL + 25 cL + 0,5 L = 1 L"
+      ]
+    },
+    "level2": {
+      "title": "L'Aquarium",
+      "objective": "Remplir un grand volume (5 L)",
+      "hints": [
+        "Utilise les seaux pour remplir l'aquarium",
+        "2 L + 2 L + 1 L = 5 L"
+      ]
+    },
+    "level3": {
+      "title": "Le Défi du Demi",
+      "objective": "Versé la moitié exacte entre le bécher et le verre",
+      "hints": [
+        "Commence par diviser les 2 L entre la bouteille et le bécher",
+        "Ensuite, divise le contenu du bécher entre lui-même et le verre",
+        "0,5 L = 500 mL"
+      ]
+    },
+    "level4": {
+      "title": "Mission Éco-Labo",
+      "objective": "Réutiliser les restes pour obtenir un volume précis",
+      "hints": [
+        "Combine intelligemment les restes",
+        "300 mL + 25 cL + 0,2 L = 750 mL"
+      ]
+    },
+    "level5": {
+      "title": "Le Maître des Volumes",
+      "objective": "Défi final : créer exactement 1,5 L",
+      "hints": [
+        "Utilise toutes tes connaissances",
+        "500 mL + 40 cL + 0,6 L = 1,5 L",
+        "1,5 L = 1500 mL"
+      ]
+    }
+  }
+}

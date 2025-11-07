@@ -1,0 +1,172 @@
+{
+  "world1": {
+    "level1": {
+      "title": "The First Beaker",
+      "objective": "Pour 50 mL into beaker B",
+      "hints": [
+        "Click on a beaker and drag it to another to pour",
+        "Look carefully at the graduations to measure 50 mL"
+      ]
+    },
+    "level2": {
+      "title": "Sharing the Water",
+      "objective": "Distribute the water equally between the two beakers",
+      "hints": [
+        "Both beakers must have the same amount",
+        "100 mL ÷ 2 = 50 mL in each beaker"
+      ]
+    },
+    "level3": {
+      "title": "Three Glasses",
+      "objective": "Distribute the water equally among the three glasses",
+      "hints": [
+        "150 mL ÷ 3 = ?",
+        "Each glass must have 50 mL"
+      ]
+    },
+    "level4": {
+      "title": "Who Has More?",
+      "objective": "Fill the orange beaker with the two other beakers",
+      "hints": [
+        "Compare the liquid heights in each beaker",
+        "30 mL + 60 mL = 90 mL"
+      ]
+    },
+    "level5": {
+      "title": "Let's Add!",
+      "objective": "Combine all liquids in the large beaker",
+      "hints": [
+        "Pour all small beakers into the large one",
+        "20 + 30 + 50 = 100 mL"
+      ]
+    }
+  },
+  "world2": {
+    "level1": {
+      "title": "The cL Mystery",
+      "objective": "Discover the centiliter: 1 cL = 10 mL",
+      "hints": [
+        "Observe: 10 mL = 1 cL",
+        "Centiliters are another way to measure"
+      ]
+    },
+    "level2": {
+      "title": "Counting in cL",
+      "objective": "Convert 50 mL to centiliters",
+      "hints": [
+        "50 mL = ? cL",
+        "10 mL = 1 cL, so 50 mL = 5 cL"
+      ]
+    },
+    "level3": {
+      "title": "Back to mL",
+      "objective": "Practice cL → mL conversion",
+      "hints": [
+        "8 cL = ? mL",
+        "1 cL = 10 mL, so 8 cL = 80 mL"
+      ]
+    },
+    "level4": {
+      "title": "The Double Carafe",
+      "objective": "Mix different units (mL and cL)",
+      "hints": [
+        "Convert everything to mL first",
+        "30 mL + 4 cL (40 mL) = 70 mL"
+      ]
+    },
+    "level5": {
+      "title": "The Magic Cocktail",
+      "objective": "Complex recipe with mL and cL",
+      "hints": [
+        "Add everything in the right order",
+        "25 mL + 3 cL + 2 cL = 75 mL"
+      ]
+    }
+  },
+  "world3": {
+    "level1": {
+      "title": "Discovering the Liter",
+      "objective": "Understand that 1 L = 1000 mL = 100 cL",
+      "hints": [
+        "The liter is a large unit",
+        "1 L = 1000 mL = 100 cL"
+      ]
+    },
+    "level2": {
+      "title": "Large Containers",
+      "objective": "Fill a 1 L bottle",
+      "hints": [
+        "Pour all small containers into the bottle",
+        "100 mL + 50 mL + 50 mL = 200 mL... keep going!"
+      ]
+    },
+    "level3": {
+      "title": "The Measurement Triangle",
+      "objective": "Connect the three units: mL, cL and L",
+      "hints": [
+        "500 mL = ? cL = ? L",
+        "500 mL = 50 cL = 0.5 L (half a liter)"
+      ]
+    },
+    "level4": {
+      "title": "Sharing a Liter",
+      "objective": "Share 1 L into equal parts",
+      "hints": [
+        "1 L to divide among 4 glasses",
+        "1000 mL ÷ 4 = 250 mL per glass"
+      ]
+    },
+    "level5": {
+      "title": "The Snack Recipe",
+      "objective": "Prepare a recipe with different units",
+      "hints": [
+        "Add: 20 mL + 15 cL + 0.1 L",
+        "Convert everything to mL: 20 + 150 + 100 = 270 mL"
+      ]
+    }
+  },
+  "world4": {
+    "level1": {
+      "title": "The Precise Potion",
+      "objective": "Create a potion with exact measurements",
+      "hints": [
+        "Every ingredient counts!",
+        "250 mL + 25 cL + 0.5 L = 1 L"
+      ]
+    },
+    "level2": {
+      "title": "The Aquarium",
+      "objective": "Fill a large volume (5 L)",
+      "hints": [
+        "Use the buckets to fill the aquarium",
+        "2 L + 2 L + 1 L = 5 L"
+      ]
+    },
+    "level3": {
+      "title": "The Half Challenge",
+      "objective": "Pour exactly half between the beaker and the glass",
+      "hints": [
+        "Start by dividing the 2 L between the bottle and the beaker",
+        "Then divide the beaker's content between itself and the glass",
+        "0.5 L = 500 mL"
+      ]
+    },
+    "level4": {
+      "title": "Eco-Lab Mission",
+      "objective": "Reuse the remainders to get a precise volume",
+      "hints": [
+        "Combine the remainders intelligently",
+        "300 mL + 25 cL + 0.2 L = 750 mL"
+      ]
+    },
+    "level5": {
+      "title": "Master of Volumes",
+      "objective": "Final challenge: create exactly 1.5 L",
+      "hints": [
+        "Use all your knowledge",
+        "500 mL + 40 cL + 0.6 L = 1.5 L",
+        "1.5 L = 1500 mL"
+      ]
+    }
+  }
+}
